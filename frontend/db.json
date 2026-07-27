@@ -1,0 +1,36 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "name": "Sharvan kumar",
+      "age": 22,
+      "city": "Bhopal",
+      "contact": "9876543210",
+      "complete": false
+    },
+    {
+      "id": "3",
+      "name": "Aman pandey",
+      "age": 21,
+      "city": "Delhi",
+      "contact": "9988776655",
+      "complete": false
+    },
+    {
+      "name": "Anuj",
+      "age": "22",
+      "city": "Motihari",
+      "contact": "1234567890",
+      "complete": false,
+      "id": "2-sljBeqju4"
+    },
+    {
+      "id": "356a",
+      "name": "Saurabh",
+      "age": "23",
+      "city": "aara",
+      "contact": "3456723458",
+      "complete": false
+    }
+  ]
+}
